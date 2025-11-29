@@ -1,0 +1,63 @@
+.graph-container {
+  width: 100%;
+}
+
+svg {
+  background: white;
+  border-radius: 12px;
+  cursor: grab;
+  border: 1px solid #ddd;
+}
+
+svg:active {
+  cursor: grabbing;
+}
+
+/* GRID */
+.grid {
+  stroke: #eee;
+  stroke-width: 1;
+}
+
+/* AXES */
+.axis {
+  stroke: #444;
+  stroke-width: 2;
+}
+
+/* TICK MARKS */
+.axis-tick {
+  stroke: #444;
+  stroke-width: 1;
+}
+
+.tick {
+  font-size: 11px;
+  fill: #444;
+}
+
+/* FUNCTION CURVE */
+.curve {
+  fill: none;
+  stroke: #0066ff;
+  stroke-width: 2;
+}
+
+/* POINTER */
+.pointer {
+  fill: #00bb66;
+  stroke: #004d2d;
+  stroke-width: 2;
+}
+
+.helper-line {
+  stroke: #888;
+  stroke-dasharray: 4;
+}
+
+.value-display {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}

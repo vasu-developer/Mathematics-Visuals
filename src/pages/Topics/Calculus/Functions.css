@@ -1,0 +1,217 @@
+.functions-page {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  align-items: flex-start;
+}
+
+/* LEFT PANEL */
+.left-panel {
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.left-panel h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+/* GRAPH PANEL */
+.graph-panel {
+  width: 90%;
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  position: relative;
+}
+
+/* INPUT + PRESETS */
+.input-box {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.input-box label {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+input {
+  padding: 10px;
+  flex: 1;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 18px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #0066ff;
+}
+
+/* PRESET BUTTONS */
+.presets {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.presets button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+  background: #f3f5ff;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 16px;
+}
+
+.presets button:hover {
+  background: #e3e7ff;
+}
+
+/* INFO BOXES */
+.info-box {
+  background: #eef6ff;
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 4px solid #0066ff;
+}
+
+.info-box h3 {
+  margin: 0 0 4px;
+}
+
+/* THEORY TEXT */
+.theory-box {
+  background: #f6f7fb;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.controls button {
+  padding: 5px 12px;
+  font-size: 18px;
+  margin-left: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+}
+
+.controls button:disabled {
+  opacity: 0.4;
+}
+
+/* GRAPH INFO */
+.value-display {
+  margin-top: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* ZOOM BUTTONS */
+.zoom-controls {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+
+.zoom-controls button {
+  padding: 6px 12px;
+  font-size: 18px;
+  background: #0066ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: 600;
+}
+
+.zoom-controls button:hover {
+  background: #004bdd;
+}
+
+.zoom-controls button:last-child {
+  background: #222;
+}
+
+.zoom-controls button:last-child:hover {
+  background: #111;
+}
+
+/* MOVE BUTTONS */
+.move-controls {
+  position: absolute;
+  left: 15px;
+  top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  z-index: 10;
+}
+
+.move-controls button {
+  padding: 6px 10px;
+  font-size: 18px;
+  background: #f1f3ff;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: 600;
+}
+
+.move-controls button:hover {
+  background: #d9ddff;
+}
+
+.move-controls div {
+  display: flex;
+  gap: 6px;
+}
+
+/* make buttons circular if you want */
+.move-controls button,
+.zoom-controls button {
+  min-width: 38px;
+  text-align: center;
+}
+
+
+/* MOBILE */
+@media(max-width: 900px) {
+
+  .functions-page {
+    flex-direction: column;
+  }
+
+  .left-panel,
+  .graph-panel {
+    width: 100%;
+  }
+
+  .graph-panel {
+    padding: 10px;
+  }
+
+  .zoom-controls {
+    top: 5px;
+    right: 5px;
+  }
+}
+
+
